@@ -15,15 +15,15 @@ Implemented functionality, as identified in the code:
 - Aggregation of operational diaries (Devnet, Testnet, manual observations).
 - Identification of HTTP responses >= 400, uncertain states, released reservations and inconclusive sessions.
 - Grouping by service and reference; duplicate prevention.
-- Manual observation entry: service, title, description, reference, severity, safety flag. Records were to be written to `radar-bugs-observacoes.jsonl` with file locking, duplicate checking and disk synchronisation.
+- Manual observation entry: service, title, description, reference, severity, safety flag. Records were to be written to the manual-observations file with file locking, duplicate checking and disk synchronisation.
 - Severity classification.
-- Review of reports: title, type, situation, destination, team response, severity. Reviews were to be appended to `radar-bugs-revisoes.jsonl`; an earlier `radar-bugs.json` was also read.
+- Review of reports: title, type, situation, destination, team response, severity. Reviews were to be appended to the review file; an earlier observations file was also read.
 - Preparation of technical reports, X post drafts, Portuguese/English materials, and PNG evidence export (`evidencia_png.py` renders text to PNG using Windows graphics resources, no external service).
 - Restrictions on disclosure of possible vulnerabilities: such reports block public post/PNG and require a private destination. Filters exist for some secret patterns.
-- Private TechnoCore drafts in `technocore/feedback.jsonl`.
+- Private TechnoCore drafts in the TechnoCore feedback file.
 - Distinction between current configuration and historical identity, and a statement that settled cost is unconfirmed when proof is missing.
 
-**Not proven by code alone.** The manual-observations file `radar-bugs-observacoes.jsonl` and the review files `radar-bugs-revisoes.jsonl` were **not located** in the audited environment, and the active review files expected under the Radar preferences folder were not accessible there. The TechnoCore drafts file was not found in the audited environment. No automatic sending to X or GitHub exists in these modules; publication depended on an external procedure and review.
+**Not proven by code alone.** The manual-observations file and the review files were **not located** in the audited environment, and the active review files expected under the Radar preferences folder were not accessible there. The TechnoCore drafts file was not found in the audited environment. No automatic sending to X or GitHub exists in these modules; publication depended on an external procedure and review.
 
 **Materials actually produced.** Materials for the HTTP 429 case exist: an evidence ZIP containing evidence, an English/Portuguese post and a technical report, and English and Portuguese images. Their existence is documented; their creation is not automatically attributed to one specific execution of the current export button.
 
@@ -31,11 +31,11 @@ Implemented functionality, as identified in the code:
 
 ## The 13 investigation records, 2026-11-30
 
-Source: `REGISTROS_MUZI_2026-11-30.json`. General date of the facts: 2026-11-30; the file gives no individual time for each record. All thirteen are marked `Publicado`, with the same reference to flop-labs/network issue #1338, comment 7281151545, attributed there to AngelGuga-web. All are marked `registrado_no_radar: false` — the index reports an external publication, but does not demonstrate insertion of the records into the Bug Radar active storage. The comment was not re-verified in the audit.
+Source: the 2026-11-30 investigation index (13 records). The index is identified in the audited records by its original file name, preserved in the private audit record for traceability. General date of the facts: 2026-11-30; the file gives no individual time for each record. All thirteen are marked `Publicado`, with the same reference to flop-labs/network issue #1338, comment 7281151545, attributed there to AngelGuga-web. All are marked `registrado_no_radar: false` — the index reports an external publication, but does not demonstrate insertion of the records into the Bug Radar active storage. The comment was not re-verified in the audit.
 
 **Correct count: 13 editorial records, not 13 independent bugs.** Two of them (10 and 13) are expressly improvements/findings. The others report problems, blockages, related symptoms, single cases or states still pending. The clearest groupings are: 03–04 (extension/confirmation), 05–07–11 (access to compute), 06–13 (costs/escrow), 08–10 (session keys), 09–12 (reconciliation of distinct channels).
 
-The index gives mainly title, component and summary; it does not contain structured "expected", "impact" and "improvement" fields. Where those appear below, they are analytical formulations needed to organise the case, distinguished from what the index itself states. Page references below are to the two PDFs cited in the index — `relatorio-bugs-30-11-2026-PT(1).pdf` and `relatorio-muzi-flop-testnet-2026-11-30.pdf` — which were **not found in the accessible tree**. Their names are in the index; the PDFs are absent. That limits the reproduction, capture, hash and calculation details attributable to the records. Approximate fee totals in the PDFs are not uniform, per the index; consult extracts before recording an exact total.
+The index gives mainly title, component and summary; it does not contain structured "expected", "impact" and "improvement" fields. Where those appear below, they are analytical formulations needed to organise the case, distinguished from what the index itself states. Page references below are to the two PDFs cited in the index — the bug report of 2026-11-30 and the FLOP Testnet report of 2026-11-30 — which were **not found in the accessible tree**. Their names are in the index; the PDFs are absent. That limits the reproduction, capture, hash and calculation details attributable to the records. Approximate fee totals in the PDFs are not uniform, per the index; consult extracts before recording an exact total.
 
 ### 01 — Official faucet returns HTTP 503 and does not credit the agent request
 
@@ -91,6 +91,6 @@ CLI / documentation, Testnet. The recorded research indicates that **4–5 FLOP 
 
 ## What remains pending
 
-- The two PDFs cited in the index (`relatorio-bugs-30-11-2026-PT(1).pdf`, `relatorio-muzi-flop-testnet-2026-11-30.pdf`) were not found in the accessible tree.
-- The manual-observations and review files (`radar-bugs-observacoes.jsonl`, `radar-bugs-revisoes.jsonl`) were not located in the audited environment.
+- The two PDFs cited in the index (the bug report of 2026-11-30, the FLOP Testnet report of 2026-11-30) were not found in the accessible tree.
+- The manual-observations and review files were not located in the audited environment.
 - The comment on issue #1338 (comment 7281151545) was not re-verified in the audit; cross-check it against the content actually published before citing it as the publication of these records.
