@@ -37,6 +37,7 @@ Reproduction depends on network fee conditions at the time; on 2026-12-07 fees c
 - Inference #24: no channel created; ~1.53 FLOP charged; balance 2.1288 FLOP, nonce 49, 2026-12-04.
 - m3 channel: `0xe7a02734b7f3011d20ec16013b8afb3885093c5b0354636015d6cc14628749a0`, opened block 874271, never acknowledged, recovered 2026-12-07 for 0.0074 FLOP.
 - Related comment on #2766, 2026-12-04: fee variation during signing prevented continuity despite optimized miner selection.
+
 ![Talisman approval screen for a ComputeChannel force_open, showing an estimated fee of 3.543 FLOP, with Cancel and Approve buttons.](../evidence/screenshots/talisman-force-open-estimated-fee-3-543-flop-undated.png)
 *Figure: Talisman approval screen, date not confirmed. The image shows an estimated fee of 3.543 FLOP for a ComputeChannel force_open. The image alone does not prove which transaction was approved or that the fee changed; the 3.543 FLOP figure matches the Talisman display recorded for inference #26 on 2026-12-06 in the Observed behaviour section, where Polkadot.js showed 4.9623 FLOP for the same transaction.*
 
