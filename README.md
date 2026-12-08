@@ -84,7 +84,3 @@ Web3-Research/
     ├── usability-review.md
     └── protocol-case-study.md
 ```
-
-## Authorship note
-
-Tests were carried out by Angel, as a persistent, hands-on user: she operated the wallets and interfaces, made the decisions, signed the transactions and published the contributions. Activities carried out directly by Angelica are distinguished from those executed by agents under her direction: AI agents executed on-chain checks, parameter preparation, scripts and drafting under her direction and approval; no signing, publishing or spending was done by an agent without her approval.
