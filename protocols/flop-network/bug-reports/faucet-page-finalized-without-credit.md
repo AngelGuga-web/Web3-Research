@@ -33,6 +33,9 @@ Reproduction is intermittent: on other occasions the page and the chain agreed, 
 
 - Comment on #2203, 2026-12-03: https://github.com/flop-labs/network/issues/2203#issuecomment-7373913652 — page showed a finalized claim; balance checked on-chain twice, one minute apart, unchanged at 0.0425 FLOP, nonce 45.
 - 2026-12-06 credit, confirmed on-chain: block 955357, transfer from the faucet signer `5CcDr5BcVWGqdyk7EK3S43PPd4E1yTFHPMGjtjqvRLttgXtw` to Angel FLOP, extrinsic `0xec06cf1e8d6938570194fa7c75b5a919180f9afba69c2d77a549912ee9be96ad`. The portal had shown green without crediting before the Chat attempt succeeded.
+
+![Faucet page on 2026-12-03 showing "Testnet claim finalized", with the refill pool at 49,826,000 of 50,000,000 FLOP remaining.](../evidence/screenshots/flop-faucet-claim-finalized-2026-12-03.png)
+*Figure: Faucet page, 2026-12-03, 06:28. The page shows "Testnet claim finalized". The image alone does not prove an on-chain credit; the balance was checked directly on-chain twice, one minute apart, and stayed at 0.0425 FLOP, nonce 45, as recorded in the Observed behaviour section.*
 - The exact mechanism of the 2026-12-06 credit is uncertain and is recorded as such: the 12 API attempts all returned 503, and the credit is attributed to the FLOP Chat attempt in the operational record, not proven by the API log.
 
 ## Impact for the user
