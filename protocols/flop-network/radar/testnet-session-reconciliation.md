@@ -18,6 +18,8 @@ Both sessions used model `qwen/qwen3-8b`. Both record the phases `initialized` â
 | Phases | All five, through `settled` | All five, through `settled` |
 | Verified turn | One, in `output_verified` | One, in `output_verified` |
 | Settlement | `settlement.channelId` matches channel A; a transaction hash and a miner amount are recorded. **No `block` field in that final event.** | `settlement.channelId` matches channel B; another transaction; state `Closed`; **`block: 359183`**. |
+![Compute Channels table on 2026-11-30 showing the parked channel Open and two channels settled at 2.9750 FLOP paid to the miner each, with status "Witness only, not verified".](../evidence/screenshots/flop-compute-channels-settled-2026-11-30.png)
+*Figure: Compute Channels table, 2026-11-30, 10:02. The image shows the parked channel Open and two channels settled at 2.9750 FLOP each. The settled rows carry the original status "Witness only, not verified"; this image does not by itself confirm those settlements on-chain, and the on-chain confirmation of the 2026-11-28 sessions is still pending, as stated in the Proof level section.*
 
 ## Amounts â€” conditional
 
