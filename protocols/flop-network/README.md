@@ -1,6 +1,6 @@
 # FLOP Network
 
-Decentralized AI Infrastructure — FLOP Testnet.
+Decentralized AI Infrastructure — Devnet and Testnet. No Mainnet activity.
 
 - [Case study](case-study.md)
 - [Radar Web3 development](radar-web3-development.md) — development stage, 2026-11-20 to early December 2026
@@ -16,7 +16,7 @@ Decentralized AI Infrastructure — FLOP Testnet.
 
 ## Scope
 
-This section documents one protocol: FLOP Network, on FLOP Testnet, as tested between 2026-11-22 and 2026-12-07. It is the first protocol documented in this repository. Future protocols are added under `protocols/` on the same pattern.
+This section documents one protocol: FLOP Network, on Devnet and FLOP Testnet, as tested between 2026-11-20 and 2026-12-07. No Mainnet activity is documented. It is the first protocol documented in this repository. Future protocols are added under `protocols/` on the same pattern.
 
 FLOP Network provides decentralized AI inference. Users open a payment channel with a miner, fund it with an escrow, send a turn, and the channel settles cooperatively. A settled payment mints Agent vouchers equal to the settled escrow. Only settlements from block 448897 count for vouchers; the campaign was recorded as expiring 2027-02-28.
 
