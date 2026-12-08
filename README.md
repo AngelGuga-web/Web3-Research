@@ -6,11 +6,10 @@ Profile: [AngelGuga-web](https://github.com/AngelGuga-web)
 
 ## Purpose
 
-This repository is the working record for investigations, functional tests, usability analyses and technical contributions in Web3. It exists to demonstrate competence through concrete work, not through claims about competence.
+This repository is the working record for investigations, functional tests, usability analyses and technical contributions in Web3.
 
 It is updated as new investigations are documented. Contributions are grouped by protocol, so new protocols can be added without reorganizing the structure.
 
-This README is an index. It is not a biography. The professional presentation, areas of focus and identity are in the [profile repository](https://github.com/AngelGuga-web/AngelGuga-web).
 
 ## Methodology
 
