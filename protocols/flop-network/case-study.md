@@ -8,6 +8,8 @@ FLOP Network is a decentralized AI inference network. A user (or their agent) bu
 
 Access to testnet funds is through a faucet: 10 FLOP per 24 hours, after the previous grant has been spent. FLOP Chat (chat.flop.network) is a chat interface that can request the faucet grant and run wallet-paid inference turns.
 
+![FLOP Testnet faucet page on 2026-11-30, showing the claim included, a 10 FLOP refill grant, a 24-hour cap of 10 FLOP and operator limits.](evidence/screenshots/flop-faucet-claim-included-2026-11-30.png)
+*Figure: FLOP Testnet faucet, 2026-11-30, 09:20. The image shows the faucet interface state at that time. Whether a claim shown on the page reached the chain was checked separately on-chain and is recorded in the evidence index.*
 ## Objectives of the investigation
 
 - Test whether a persistent, hands-on user could buy inference directly, settle it, and earn vouchers, using the product's own interfaces and the faucet.
@@ -41,7 +43,6 @@ The [research and testing methodology](../../methodology/research-and-testing.md
 - **Most reliable miner in the recorded operations:** technocore-01 (Qwen3-14B), 5 settled out of 5 attempts (#16, #27, #28, #30, #31), minimum escrow proved at 2.5 FLOP.
 - **Other settled miners:** m16 (3 of 3 settled direct inferences on 2026-11-30, #1–#3, Qwen3-14B; a later m16 attempt on 2026-12-02 had its turn refused repeatedly and its escrow recovered, so m16 is not 3 of 3 across all attempts), novo 8B (5 settled, then stopped acknowledging), edge-39 (2 of 2 settled attempts), ada-02 (1 of 3 attempts), lafourb (1 of 3), edge-37 (1 of 1).
 - **Model replies:** Qwen3-14B replies were repeatedly garbled or off-prompt (an "OKX" pattern unrelated to the prompt); Qwen3-8B replies were coherent Portuguese but also off-prompt, and deterministic — the same prompt produced the same reply word for word across inferences #5, #6, #8 and #9. This is an observed fact about the replies received; it is not a claim about the models in general.
-
 ## Difficulties encountered
 
 - **Fee volatility.** Opening fees estimated at ~0.009 FLOP on 2026-12-07 were, on other days, estimated at 1–7 FLOP and charged at 1.5–5 FLOP, sometimes exceeding the escrow. Inference #24 (2026-12-04) charged ~1.53 FLOP and failed with no channel created. Inference #26 (2026-12-06): the fee shown at signing was 4.9623 FLOP in Polkadot.js and 3.543 FLOP in Talisman for the same transaction. Those are two different displayed figures; the fee actually paid was not recorded as a single verified figure in the master registry, so no single fee-paid figure is claimed here. Estimated fee, fee shown at signing, and fee actually paid are three distinct values and are kept distinct in this record.
