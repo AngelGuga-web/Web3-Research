@@ -1,6 +1,6 @@
 # Evidence Index — FLOP Network
 
-Verified evidence supporting the results in this section. Each entry can be checked on FLOP Testnet (explorer: `testnet.flopscan.io`; RPC `wss://testnet.flop.network`). No private journals, keys, seeds or full settlement PDFs are copied here; the PDFs are listed by inference number as a pointer to the local record, not reproduced.
+Verified evidence supporting the results in this section. Each entry can be checked on FLOP Testnet (explorer: `testnet.flopscan.io`; RPC `wss://testnet.flop.network`). Storage policy (2026-12-08): 18 unique settlement receipts exist in the local working record, inferences 1, 2, 3, 4, 5, 6, 8, 9, 10, 13, 16, 22, 25, 26, 27, 28, 30 and 31. An earlier count of 21 was incorrect; 5 additional files found in the version history are duplicates, not distinct receipts. Three receipts are published here as originals, in Portuguese, in evidence/receipts/. The other 15 are listed by inference number as a pointer to the local record, not reproduced. Screenshots are stored once in evidence/screenshots/ and displayed in the document where they are most relevant; other documents link to them here. Six reserve images were classified and are not published.
 
 **Proof levels used in this index:** 18 voucher-earning settlements in the table below were verified on-chain. The 2 earlier Radar sessions of 2026-11-28 are listed separately, with responses, receipts, verified turns and locally recorded settlements; their independent on-chain confirmation is still pending. The total is therefore 20 operations classified as settled in the master registry, not 20 settlements all verified on-chain. Public identifiers (wallet, channels, transactions, blocks) are published in full where relevant to verification. The wallet is a test wallet, not a personal financial wallet. Private keys, PEM files, seed phrases, passwords, tokens, credentials and session private keys are never included.
 
@@ -28,10 +28,9 @@ Wallet: Angel FLOP, `5GYPzZiCtabH27jEdmewKnmBb41UYGmg53A74MZJxpyvXU6x`.
 | 28 | 2026-12-07 | technocore-01 | Qwen3-14B | 2.5 | 2.125 | 1033751 | `0xf57d4b3be8948d3b382e4ad6f1c77b4163dd87a6e5639cdda41ee44ca7946b09` |
 | 30 | 2026-12-07 | technocore-01 | Qwen3-14B | 4.4 | 3.74 | 1044598 | `0x4640c69459438b59b609ceb2a09bbf6745eca61950f9d1be597c1bcc22d2078f` |
 | 31 | 2026-12-07 | technocore-01 | Qwen3-14B | 4.4 | 3.74 | 1046294 | `0x8984e0fd1b86f743afd808d6e0b4486189077685018d57cd29d26af53be54554` |
-
 Notes:
 
-- Inferences #1–#3, #5, #6, #8–#10, #13, #16, #22, #25–#28, #30 and #31 each have a settlement receipt (PDF comprovante, 2 pages) in the local working record, named by inference number and date. The PDFs are not copied into this repository.
+- Inferences #1–#3, #5, #6, #8–#10, #13, #16, #22, #25–#28, #30 and #31 each have a settlement receipt (PDF comprovante, 2 pages) in the local working record, named by inference number and date. Three receipts (inferences 1, 2 and 31) are published in evidence/receipts/; the other 15 are not copied into this repository.
 - Inference #7 (ada-02, 0.8 FLOP, 2026-12-01) never acknowledged and was recovered; it is not a settlement and is not listed here.
 - Inference #29 (flopturnriver, 4.4 FLOP, 2026-12-07) never acknowledged and was recovered; it is not a settlement.
 - Two Radar sessions on 2026-11-28 (m16, Qwen3-8B, 3.5 FLOP each) predate the voucher cutoff and earned no vouchers. Their documentary status differs, as corrected by the documentary audit of 2026-12-08: **session B is locally documented** (session diary, phases through `settled`, last entry block 359183, state `Closed`); **session A has no block field in its final event**; **block 357914 was not found in the text/code files examined in that audit** and is not proven by the files located. Both final events record a `minerPaid` equivalent to 2.975 FLOP **if the unit has 18 decimals**. On-chain reconciliation of both is still pending. The filename divergence is partially clarified (session B's file uses channel A's prefix, but its events are internally coherent for B); neither full channel ID is published as confirmed. The truncated identifiers `0xebe224b9…` and `0xdcd68e7a…` from the master registry are retained only as the registry's partial record, and their association to a specific block is not certified here. Full detail: [../radar/testnet-session-reconciliation.md](../radar/testnet-session-reconciliation.md).
@@ -48,8 +47,32 @@ Notes:
 | 2026-12-06 | 33.7 |
 | 2026-12-07 | 47.5 |
 
-Voucher instrument: `0x9eeb574d95c5fec6786b691f65a4b78ca519c5241883113a15418f44f7f076ee`. Only settlements from block 448897 count.
+![Flopscan voucher distribution on 2026-11-30, showing 3.5 vouchers minted at block 476652, cutoff block 448897 and expiry 2027-02-28.](screenshots/flopscan-voucher-distribution-2026-11-30.png)
+*Figure: Flopscan voucher distribution, 2026-11-30. The image shows the campaign state and the first mint at block 476652. Voucher totals before and after are recorded in the table above.*
 
+Voucher instrument: `0x9eeb574d95c5fec6786b691f65a4b78ca519c5241883113a15418f44f7f076ee`. Only settlements from block 448897 count.
+## Screenshots
+
+| File | Date | What it shows | Displayed in |
+|---|---|---|---|
+| [flop-faucet-claim-included-2026-11-30.png](screenshots/flop-faucet-claim-included-2026-11-30.png) | 2026-11-30 | Faucet page, claim included, 10 FLOP refill grant, operator limits | [Case study](../case-study.md) |
+| [flop-compute-channels-settled-2026-11-30.png](screenshots/flop-compute-channels-settled-2026-11-30.png) | 2026-11-30 | Compute Channels table, parked channel Open, two channels settled at 2.9750 FLOP each, status "Witness only, not verified" | [Testnet session reconciliation](../radar/testnet-session-reconciliation.md) |
+| [flopscan-voucher-distribution-2026-11-30.png](screenshots/flopscan-voucher-distribution-2026-11-30.png) | 2026-11-30 | Flopscan voucher distribution, 3.5 vouchers minted at block 476652, cutoff 448897, expiry 2027-02-28 | Below, Voucher progression |
+| [flop-faucet-claim-finalized-2026-12-03.png](screenshots/flop-faucet-claim-finalized-2026-12-03.png) | 2026-12-03 | Faucet page, "Testnet claim finalized", refill pool 49,826,000 of 50,000,000 FLOP remaining | [Faucet page finalized without credit](../bug-reports/faucet-page-finalized-without-credit.md) |
+| [flop-chat-first-attempt-2026-12-02.png](screenshots/flop-chat-first-attempt-2026-12-02.png) | 2026-12-02 | FLOP Chat first test, Qwen3-4B, "The wallet fee check timed out", vouchers 17.3 | [Bug report 3158](../bug-reports/3158-flop-chat-no-settlement.md) |
+| [flop-chat-verified-miner-receipt-2026-12-07.png](screenshots/flop-chat-verified-miner-receipt-2026-12-07.png) | 2026-12-07 | FLOP Chat, two answers, verified miner receipt for channel 0x04fc8490...f5eab5d, vouchers 38.7 | [Bug report 3158](../bug-reports/3158-flop-chat-no-settlement.md) |
+| [talisman-force-open-estimated-fee-3-543-flop-undated.png](screenshots/talisman-force-open-estimated-fee-3-543-flop-undated.png) | Date not confirmed | Talisman approval screen, ComputeChannel force_open, estimated fee 3.543 FLOP | [Bug report 3035](../bug-reports/3035-fee-changes-during-signing.md) |
+| [flop-chat-miner-capacity-rate-limit-undated.png](screenshots/flop-chat-miner-capacity-rate-limit-undated.png) | Date not confirmed, approximately early December 2026 | FLOP Chat, miner capacity-rate limit, 265 G_n/s per channel, vouchers 20.8 | [Bug report 3158](../bug-reports/3158-flop-chat-no-settlement.md) |
+
+## Published settlement receipts
+
+Three original receipts are published in evidence/receipts/. They are investigation records produced during the investigation, in Portuguese, and are not protocol-issued documents. Each contains, in addition to the table data above, vouchers and balance before and after, opening fee, prompt, model reply, token counts, termination reason and the verified V3 turn receipt with enclave signature. The remaining 15 receipts stay as pointers in the Settled inferences notes above.
+
+| Inference | Date | Miner | Escrow (FLOP) | Settled block | File |
+|---|---|---|---|---|---|
+| 1 | 2026-11-30 | m16 | 3.5 | 476652 | [settlement-receipt-inference-01-2026-11-30-pt.pdf](receipts/settlement-receipt-inference-01-2026-11-30-pt.pdf) |
+| 2 | 2026-11-30 | m16 | 3.5 | 478912 | [settlement-receipt-inference-02-2026-11-30-pt.pdf](receipts/settlement-receipt-inference-02-2026-11-30-pt.pdf) |
+| 31 | 2026-12-07 | technocore-01 | 4.4 | 1046294 | [settlement-receipt-inference-31-2026-12-07-pt.pdf](receipts/settlement-receipt-inference-31-2026-12-07-pt.pdf) |
 ## Faucet credits (verified on-chain)
 
 | Date | Block | Transaction |
