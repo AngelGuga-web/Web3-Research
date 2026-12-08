@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-01 (first observed in this individual report), recurring through 2026-12-06. Note on dates: the 2026-11-30 investigation records (ficha 01) record a separate HTTP 503 faucet observation on 2026-11-30. These are two distinct observations on two dates; they are not merged here into a single first observation.
 - **Environment:** FLOP Testnet faucet, `https://faucet.flop.network`, signed API claims (`POST /v1/testnet/agent-claims`).
-- **GitHub issue:** [#2203](https://github.com/flop-labs/network/issues/2203) — "Testnet faucet: repeated 503 faucet_busy rejections while /health is ok and the grant queue is nearly empty", opened by technocore-labs, 2026-11-30. Angel's measurements were added as comments on 2026-12-01 and 2026-12-03.
+- **GitHub issue:** [#2203](https://github.com/flop-labs/network/issues/2203) — "Testnet faucet: repeated 503 faucet_busy rejections while /health is ok and the grant queue is nearly empty", opened by technocore-labs, 2026-11-30. Measurements were added as comments on 2026-12-01 and 2026-12-03.
 - **Known state as of 2026-12-08:** Open, `area:economics`, `status:triage`, `type:bug`, `net:testnet`. No fix documented.
 
 ## Context

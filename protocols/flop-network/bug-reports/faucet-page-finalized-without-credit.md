@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-01, 2026-12-03, 2026-12-06.
 - **Environment:** FLOP Testnet faucet web page, `https://faucet.flop.network`, and FLOP Chat faucet flow.
-- **GitHub issue:** [#2203](https://github.com/flop-labs/network/issues/2203). Angel's measurement was added as a comment on 2026-12-03.
+- **GitHub issue:** [#2203](https://github.com/flop-labs/network/issues/2203). A measurement was added as a comment on 2026-12-03.
 - **Known state as of 2026-12-08:** Open. No fix documented.
 
 ## Context
@@ -16,8 +16,8 @@ The page shows "finalized" or "delivered" only after an on-chain transfer to the
 ## Observed behaviour
 
 - **2026-12-01:** the faucet page showed "delivered" without transferring anything on-chain. Later the same day it returned a JSON error: `Unexpected token '<', "<!doctype "... is not valid JSON`.
-- **2026-12-03, ~06:29:** the page showed "Testnet claim finalized. View transaction" for the Angel FLOP wallet, with the refill pool showing 49,826,000 of 50,000,000 FLOP remaining. The balance was checked directly on-chain twice, about one minute apart: it stayed **0.0425 FLOP**, nonce 45. No credit. By ~06:34 the "View transaction" link was no longer on the page. A screenshot taken by Angel is the visual record of the message.
-- **2026-12-06:** the portal showed green without crediting. Angel obtained the 10 FLOP credit through FLOP Chat on the third attempt; the credit was confirmed on-chain at block 955357. The portal's green state did not correspond to a credit.
+- **2026-12-03, ~06:29:** the page showed "Testnet claim finalized. View transaction" for the Angel FLOP wallet, with the refill pool showing 49,826,000 of 50,000,000 FLOP remaining. The balance was checked directly on-chain twice, about one minute apart: it stayed **0.0425 FLOP**, nonce 45. No credit. By ~06:34 the "View transaction" link was no longer on the page. A screenshot is the visual record of the message.
+- **2026-12-06:** the portal showed green without crediting. The 10 FLOP credit was obtained through FLOP Chat on the third attempt; the credit was confirmed on-chain at block 955357. The portal's green state did not correspond to a credit.
 - A related interface behaviour, observed 2026-12-01: the page reuses the same nonce on every click, so clicking 20 times is 20 attempts with the same (already refused) nonce, not 20 retries.
 
 ## Reproduction steps
@@ -33,11 +33,11 @@ Reproduction is intermittent: on other occasions the page and the chain agreed, 
 
 - Comment on #2203, 2026-12-03: https://github.com/flop-labs/network/issues/2203#issuecomment-7373913652 — page showed a finalized claim; balance checked on-chain twice, one minute apart, unchanged at 0.0425 FLOP, nonce 45.
 - 2026-12-06 credit, confirmed on-chain: block 955357, transfer from the faucet signer `5CcDr5BcVWGqdyk7EK3S43PPd4E1yTFHPMGjtjqvRLttgXtw` to Angel FLOP, extrinsic `0xec06cf1e8d6938570194fa7c75b5a919180f9afba69c2d77a549912ee9be96ad`. The portal had shown green without crediting before the Chat attempt succeeded.
-- The exact mechanism of the 2026-12-06 credit is uncertain and is recorded as such: the 12 API attempts all returned 503, and the credit is attributed to the FLOP Chat attempt by Angel's own report, not proven by the API log.
+- The exact mechanism of the 2026-12-06 credit is uncertain and is recorded as such: the 12 API attempts all returned 503, and the credit is attributed to the FLOP Chat attempt in the operational record, not proven by the API log.
 
 ## Impact for the user
 
-- The user believes she has received funds, stops trying, and only discovers the failure when a purchase fails for insufficient balance.
+- The user believes the funds have been received, stops trying, and only discovers the failure when a purchase fails for insufficient balance.
 - The false confirmation wastes the user's time and undermines trust in the faucet's status display.
 - The reused nonce means repeated clicks silently repeat a failed attempt.
 
