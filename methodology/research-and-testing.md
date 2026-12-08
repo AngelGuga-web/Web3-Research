@@ -15,14 +15,13 @@ This methodology deepens the summary published in the [profile repository](https
 6. **Document success as well as failure.** A feature that works correctly is a result. A record that only lists failures misrepresents the product.
 7. **Do not invent to fill gaps.** If a value, a date or a cause was not recorded, say so.
 8. **Transparency & Independent Verifiability.** Do not only present a result. Whenever possible, publish the relevant evidence — wallet, channel, transaction, block, event, measurement, receipt — so that a third party can verify the result independently. Public identifiers are published in full where they are relevant to verification. This applies to the test operations documented in this repository; private keys, PEM files, seed phrases, passwords, tokens, credentials and session private keys are never published.
-9. **Critical Investigation & Evidence Reconciliation.** Question the results presented, including your own. Identify inconsistencies, confront different sources against each other, and seek documentary proof. A single source, a single interface, or a single log line is not a reconciliation. Where two sources disagree, record both, state which one is better evidenced, and do not silently pick the one that fits.
+9. **Critical Investigation & Evidence Reconciliation.** Question the results presented, including results produced during the investigation itself. Identify inconsistencies, confront different sources against each other, and seek documentary proof. A single source, a single interface, or a single log line is not a reconciliation. Where two sources disagree, record both, state which one is better evidenced, and do not silently pick the one that fits.
 10. **Qualitative observations are valid usability evidence.** A user's hesitation, confusion, or inability to tell what happened is evidence about usability, even when it has no numeric metric. Record it as an observation, with its context, and do not discard it for lack of a number.
 11. **Distinguish what can be verified publicly from what was examined privately.** A document that is publicly verifiable (an on-chain event, a public GitHub comment) and a private record examined during an audit (a local diary, a screenshot shown to an auditor) have different proof levels. State which kind each piece of evidence is.
 12. **Distinguish on-chain checks from off-chain checks.** An on-chain state check (balance, channel state, settlement event) and an off-chain check (a response received, an interface shown, a service reply) verify different things. Do not present one as proof of the other.
 13. **Keep the four levels apart: planned, implemented in code, tested locally, network-validated.** A planned flow, a function found in code, a local test, and an operation confirmed on the network are four different levels. Code that handles an error does not prove the error occurred on a specific date; a local test does not prove a network operation.
-14. **Keep the tester's participation distinct from agents' operations.** Angel's direct participation — operating wallets and interfaces, making decisions, signing, publishing — is recorded separately from operations executed by AI agents under her direction (on-chain checks, parameter preparation, scripts, drafting). One is not presented as the other.
-15. **Do not presume a cause was determined.** An investigated failure may have an unknown cause. Record the observation, the hypotheses considered, and what would confirm or refute each one. Do not present a hypothesis as a proven cause.
-16. **Keep observations, hypotheses, proven results and improvement proposals apart.** An observation is what happened. A hypothesis is a possible explanation. A proven result is what the evidence establishes. A proposal is what should change. They are not interchangeable.
+14. **Do not presume a cause was determined.** An investigated failure may have an unknown cause. Record the observation, the hypotheses considered, and what would confirm or refute each one. Do not present a hypothesis as a proven cause.
+15. **Keep observations, hypotheses, proven results and improvement proposals apart.** An observation is what happened. A hypothesis is a possible explanation. A proven result is what the evidence establishes. A proposal is what should change. They are not interchangeable.
 
 ## Test lifecycle
 
@@ -114,18 +113,7 @@ Every investigation has limits. State them:
 - Time window and network conditions at the time.
 - Anything that depends on a third party, such as a miner, a faucet or a relayer, and was outside the tester's control.
 
-## Roles
-
-- **The user-tester** operates the product, makes the decisions, signs transactions and publishes contributions. In this repository, that is Angel.
-- **AI agents** may prepare parameters, run read-only on-chain checks, draft documentation and organize evidence. They do not sign, publish or spend without the tester's approval, and their contribution is not presented as the tester's own hands-on experience.
-
 ## What this methodology does not do
 
 - It does not certify a protocol as safe, audited or production-ready.
-- It does not attribute software engineering, programming or smart-contract audit competence to the tester.
 - It does not treat a single successful run as proof that a product always works, or a single failure as proof that it never does.
-- It does not present these principles as professional certifications. Transparency & Independent Verifiability and Critical Investigation & Evidence Reconciliation are demonstrated characteristics of this working methodology, shown by the investigations in this repository — not credentials, titles or qualifications.
-
-## Professional positioning
-
-The competencies this methodology is used to demonstrate are: Product Research, Functional Testing, User Experience & Usability, Protocol Analysis, Bug Investigation & Reporting, Evidence-based Technical Documentation, Transparency & Independent Verifiability, Product Conception and Development Direction, and Critical Investigation & Evidence Reconciliation. They are demonstrated by concrete investigations, not asserted by comparison with other participants. No comparison of quality, relevance, competence or performance between the tester and other participants is made in this repository.
