@@ -16,7 +16,7 @@ Labels used here: **projected**, **implemented in code**, **tested locally**, **
 
 ## The two identifiers
 
-Both identifiers are published here in full because they are already public in GitHub issue #1559, and because Angel authorised public exposure of the FLOP/Radar test operations to allow independent verification.
+Both identifiers are published here in full; they are already public in GitHub issue #1559.
 
 | Reference | Identifier |
 |---|---|
@@ -42,7 +42,7 @@ The divergent reference appears:
 - In GitHub issue #1559, as a reference to a "separate project record".
 - In recovered messages of 2026-11-26, as text from the project memory.
 
-It was **not found** in the local text and code files examined by the Work Executor.
+It was **not found** in the local text and code files examined in the documentary audit.
 
 ## What was not found
 
@@ -60,7 +60,7 @@ A transcription or record error remains a **plausible** explanation, but it is *
 
 ### 2026-11-21 — Preserve the original DID
 
-Angel had already required that the original DID be copied exactly, including the `did:key:` prefix, and that no new identity be created or published without her review. A recovered conversation describes an internal message error that used `key:` instead of `did:key:`. That prefix error is documented, but **there is no proof that it produced the second sequence**.
+It was established as a requirement that the original DID be copied exactly, including the `did:key:` prefix, and that no new identity be created or published without review. A recovered conversation describes an internal message error that used `key:` instead of `did:key:`. That prefix error is documented, but **there is no proof that it produced the second sequence**.
 
 On the same day, the HTTP 429 occurrence was recorded. The PT image and the original ZIP package were inspected directly: both show the **original DID** under "current agent configuration". The image expressly separates that configuration from the historical record of the request.
 
@@ -68,11 +68,11 @@ On the same day, the HTTP 429 occurrence was recorded. The PT image and the orig
 
 ### 2026-11-24 — DID omitted from a faucet request
 
-A recovered conversation reports that Angel **omitted the DID** from a faucet request because of a divergence perceived in a local file. The guidance recorded was to preserve the original DID and the Talisman wallet, without creating another identity. The specific local file containing the divergence **was not identified** in the audited tree.
+A recovered conversation reports that the DID was **omitted** from a faucet request because of a divergence perceived in a local file. The guidance recorded was to preserve the original DID and the Talisman wallet, without creating another identity. The specific local file containing the divergence **was not identified** in the audited tree.
 
 ### 2026-11-26 — Comparison, publication interrupted, issue #1559 opened
 
-Before the issue, recovered messages compare the signed TechnoCore receipt with the different reference in the project memory. Publication was interrupted while the identifiers were checked. Angel reiterated that she wanted to preserve the imported DID, the Talisman wallet and the existing wallet.
+Before the issue, recovered messages compare the signed TechnoCore receipt with the different reference in the project memory. Publication was interrupted while the identifiers were checked. The requirement recorded was to preserve the imported DID, the Talisman wallet and the existing wallet.
 
 On **2026-11-26, 13:36 UTC**, issue [#1559](https://github.com/flop-labs/network/issues/1559) was opened. It records both texts, declares the **original** as the operational DID loaded by Radar and as the DID of the TechnoCore receipt, and asks for clarification about a possible DID requirement for gateway authorisation or agent attribution.
 
@@ -86,26 +86,24 @@ Issue #1559 mainly concerns Testnet gateway access for Qwen3-14B: it reports HTT
 
 The issue remains open and classified for triage in the record consulted. Its only comment suggests an alternative route via `ComputeChannel`, **without answering the question about the DIDs**. No evidence was found, in the sources examined, of a credential issued for the divergent text, authorisation transferred, an inference request signed by another identity, or a fix confirmed by the FLOP team.
 
-## Angel's decisions
+## Decisions during the investigation
 
-The decisions recovered are consistent: **keep the original identity**, do not generate or import another DID, do not replace records or the Talisman wallet to try to resolve the divergence, and check before publishing or associating a contribution with the identity. Those decisions guided the interruption of publication during the check and the use of the original DID in the issue.
+During the investigation, the original identity, the Talisman wallet and the existing records were preserved. No new DID was generated or imported, and no records or wallet were replaced to resolve the divergence. Publication was interrupted while the identifiers were checked, and the original DID was used in the issue.
 
-Angel's decision to preserve the original identity, the Talisman wallet and the existing records — refusing indiscriminate replacement of identities to bypass operational difficulties — is part of the operational governance of the project, not a workaround.
+## Recorded recollection
 
-## Angel's recollection
+The recollection recorded is that the divergent identifier appeared unexpectedly, without a second identity having been requested, created or imported. At the time, the impression recorded was that the project itself could have attributed another identifier.
 
-Angel recalls that the divergent identifier appeared unexpectedly, without her having requested, created or imported a second identity. At the time, she had the impression that the project itself could have attributed another identifier to her.
-
-This is recorded expressly as a **recollection of the user's experience, not as conclusive evidence** that FLOP generated another identity. The origin of the divergent reference remains unknown.
+This is recorded expressly as a **recollection, not as conclusive evidence** that FLOP generated another identity. The origin of the divergent reference remains unknown.
 
 ## Faithful formulation
 
-> In November 2026, the Radar Web3 identity audit found a divergent textual reference in the project memory. The operational DID recorded in Radar, in the available Devnet evidence and in the TechnoCore receipt was the same. The divergent reference did not pass Radar's format validation; no proof was found of the generation or use of a second identity. Angel determined that the original identity and wallet be preserved. The origin of the divergent text and its possible effect on the gateway remained unconfirmed.
+> In November 2026, the Radar Web3 identity audit found a divergent textual reference in the project memory. The operational DID recorded in Radar, in the available Devnet evidence and in the TechnoCore receipt was the same. The divergent reference did not pass Radar's format validation; no proof was found of the generation or use of a second identity. It was determined that the original identity and wallet be preserved. The origin of the divergent text and its possible effect on the gateway remained unconfirmed.
 
 ## What remains pending
 
 - The project-memory record that introduced the different text.
-- A possible screenshot of the interface that Angel recalls.
+- A possible screenshot of the interface mentioned in the recorded recollection.
 - A specific answer from FLOP about authorisation / attribution.
 - Independent on-chain or cryptographic revalidation, if it is ever required.
 

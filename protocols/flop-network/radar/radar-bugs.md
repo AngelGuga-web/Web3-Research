@@ -27,9 +27,9 @@ Implemented functionality, as identified in the code:
 
 **Materials actually produced.** Materials for the HTTP 429 case exist: an evidence ZIP containing evidence, an English/Portuguese post and a technical report, and English and Portuguese images. Their existence is documented; their creation is not automatically attributed to one specific execution of the current export button.
 
-**Functional evaluation by Angel — observed on FLOP (usability).** Clicking "Conciliar sessões" (Reconcile sessions) produced no visible change for Angel. This is documented as a usability observation, without attributing an unproven technical cause. Angel also corrected guidance that confused the Bug Radar tab with the FLOP Testnet tab.
+**Functional evaluation — observed on FLOP (usability).** Clicking "Conciliar sessões" (Reconcile sessions) produced no visible change. This is documented as a usability observation, without attributing an unproven technical cause. Guidance that confused the Bug Radar tab with the FLOP Testnet tab was also corrected.
 
-## The 13 Muzi investigation records, 2026-11-30
+## The 13 investigation records, 2026-11-30
 
 Source: `REGISTROS_MUZI_2026-11-30.json`. General date of the facts: 2026-11-30; the file gives no individual time for each record. All thirteen are marked `Publicado`, with the same reference to flop-labs/network issue #1338, comment 7281151545, attributed there to AngelGuga-web. All are marked `registrado_no_radar: false` — the index reports an external publication, but does not demonstrate insertion of the records into the Bug Radar active storage. The comment was not re-verified in the audit.
 
@@ -71,7 +71,7 @@ FlopSessionKeys, Testnet. Creation for the same `owner/delegate` pair failed; re
 
 ### 09 — Old Radar channel open without a validated turn
 
-ComputeChannel / Radar, Testnet. The summary says the local diary reached a signature for `timeout`, **without a terminal refund event**. Pages 9–10. It expressly instructs to link to the case already identified by the journal, without duplicating it. Expected: reconciliation to a terminal state and proof of release or spend. Impact: escrow with uncertain destination in the available record. **Do not state refund or loss:** absence of an event in the diary is a documentary gap. Related to the channel flows in 12, but described as the old Radar channel, not the same channel as the Muse channel.
+ComputeChannel / Radar, Testnet. The summary says the local diary reached a signature for `timeout`, **without a terminal refund event**. Pages 9–10. It is linked to the case already identified by the journal, without duplicating it. Expected: reconciliation to a terminal state and proof of release or spend. Impact: escrow with uncertain destination in the available record. **Do not state refund or loss:** absence of an event in the diary is a documentary gap. Related to the channel flows in 12, but described as the old Radar channel, not the same channel as in record 12.
 
 ### 10 — Session key expiry warning
 
@@ -81,17 +81,16 @@ FlopSessionKeys / interface, Testnet. A new session would expire at block **550,
 
 Gateway/broker, Testnet. The summary reports an intermittent catalogue and routes with **404 or unavailability** on 2026-11-30. Pages 10–11. Expected: documented routes or clear unavailability states. Impact: discovery and contracting impaired. Pending: separate each route, time and response; "no web flow" may represent a product/documentation gap, not necessarily a bug with the same cause. Related to 05 and 07.
 
-### 12 — Muse channel via `force` open, without a computed turn
+### 12 — Channel via `force` open, without a computed turn
 
-FLOP CLI / ComputeChannel, Testnet. The index records **two** delegate channels opened by `force`, both in `pendingAck`, with `lockedComputeConsumed = 0` and no computed turn at the close of the text. Pages 11–12. Expected: progress to a turn/receipt or a recoverable terminal state. Impact: escrow committed without confirmed compute at that moment. Temporal state: the file itself asks to check whether it changed afterwards; a third attempt started at approximately **10:56** was also recorded as unreconciled. Do not treat the two channels and the third attempt as three independent bugs.
+FLOP CLI / ComputeChannel, Testnet. The index records **two** delegate channels opened by `force`, both in `pendingAck`, with `lockedComputeConsumed = 0` and no computed turn at the close of the text. Pages 11–12. Expected: progress to a turn/receipt or a recoverable terminal state. Impact: escrow committed without confirmed compute at that moment. Temporal state: whether it changed afterwards was not established in the record; a third attempt started at approximately **10:56** was also recorded as unreconciled. Do not treat the two channels and the third attempt as three independent bugs.
 
 ### 13 — Minimum escrow and origin of the debit in `session run`
 
-CLI / documentation, Testnet. The recorded research indicates that **4–5 FLOP is not a general requirement** and that the CLI signs with the *delegate* wallet. Pages 12–13. The index instructs to treat this as a **finding/documentation, not a proven network failure**. Expected: explicit escrow requirements and paying wallet. Impact: financial estimates or attempts misunderstood. Proposal: document parameters per flow and the origin of the debit. Related directly to 06 and to the cost questions in 12.
+CLI / documentation, Testnet. The recorded research indicates that **4–5 FLOP is not a general requirement** and that the CLI signs with the *delegate* wallet. Pages 12–13. This is treated as a **finding/documentation, not a proven network failure**. Expected: explicit escrow requirements and paying wallet. Impact: financial estimates or attempts misunderstood. Proposal: document parameters per flow and the origin of the debit. Related directly to 06 and to the cost questions in 12.
 
 ## What remains pending
 
 - The two PDFs cited in the index (`relatorio-bugs-30-11-2026-PT(1).pdf`, `relatorio-muzi-flop-testnet-2026-11-30.pdf`) were not found in the accessible tree.
 - The manual-observations and review files (`radar-bugs-observacoes.jsonl`, `radar-bugs-revisoes.jsonl`) were not located in the audited environment.
 - The comment on issue #1338 (comment 7281151545) was not re-verified in the audit; cross-check it against the content actually published before citing it as the publication of these records.
-- Cross-check these records against the investigations already documented by Muse, avoiding duplication and artificial inflation of the contribution count.
