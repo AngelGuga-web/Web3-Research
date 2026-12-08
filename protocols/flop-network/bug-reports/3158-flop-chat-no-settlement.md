@@ -39,7 +39,14 @@ A wallet-paid turn in FLOP Chat settles on-chain, and the corresponding Agent vo
 - Voucher balance 38.7 before and after both turns, verified on-chain.
 - Related reports with the same shape: #2779 (2026-12-04, 8 FLOP channel, answer received, vouchers stuck at 29.7, channel still open ~36h later) and #3151 (2026-12-07, verified receipt, 0.5 FLOP channel open and locked, no settlement). These are related reports, not duplicates: different wallet, different day, different escrow.
 - Direct-channel control: on the same day, four direct inferences (#27, #28, #30, #31) settled through owner-signed `forceOpen` and cooperative settlement, and vouchers rose from 33.7 to 47.5. The settlement mechanism worked; the chat path did not.
+![FLOP Chat on 2026-12-02, first test, model Qwen3-4B, showing the message "The wallet fee check timed out. No session funding was requested." and agent vouchers at 17.3.](../evidence/screenshots/flop-chat-first-attempt-2026-12-02.png)
+*Figure: FLOP Chat first test, 2026-12-02, 08:11. The image shows the fee check timing out and no session funded. The voucher balance shown is 17.3.*
 
+![FLOP Chat on 2026-12-07 showing two model answers and a verified miner receipt for channel 0x04fc8490...f5eab5d, with agent vouchers at 38.7.](../evidence/screenshots/flop-chat-verified-miner-receipt-2026-12-07.png)
+*Figure: FLOP Chat, 2026-12-07, 18:34. The image shows two answers and a verified miner receipt for the channel. A verified miner receipt is not an on-chain settlement; the channel stayed Open at the last check at block 1042191 and vouchers stayed at 38.7, as recorded in the Observed behaviour section.*
+
+![FLOP Chat showing a miner capacity-rate limit message, stating the miner reserves 265 G_n/s per channel, so a 90-block channel settles at most 23,850 G_n against 368,640 G_n needed, with agent vouchers at 20.8.](../evidence/screenshots/flop-chat-miner-capacity-rate-limit-undated.png)
+*Figure: FLOP Chat, date not confirmed, approximately early December 2026. The image shows the miner capacity-rate limit. The date is approximate, based on the voucher balance of 20.8 shown in the image; it is not presented as an exact date.*
 ## Impact for the user
 
 - The user pays for compute (0.5 FLOP escrow locked, ~0.98 FLOP held in the inference account) and receives an answer, but earns no voucher — the stated reward for wallet-paid chat.
