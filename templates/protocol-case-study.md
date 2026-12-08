@@ -17,7 +17,7 @@ YYYY-MM-DD to YYYY-MM-DD.
 ## Context and environments
 
 - Network and environment (testnet or mainnet — never confuse the two).
-- Wallet, interfaces and tools used, distinguishing tools used directly by the tester from tools operated through AI agents.
+- Wallet, interfaces and tools used.
 - Models, versions or configurations tested, if applicable.
 
 ## Methodology applied
@@ -50,7 +50,7 @@ Concrete suggestions, each following from an observed problem.
 
 ## Limitations
 
-What was not tested, sample size, time window, and anything outside the tester's control. State explicitly what is a fact, what is a hypothesis, and what is an interpretation.
+What was not tested, sample size, time window, and anything outside the scope of the test. State explicitly what is a fact, what is a hypothesis, and what is an interpretation.
 
 ## References
 

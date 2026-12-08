@@ -7,7 +7,7 @@ Use this template for a usability review of one product or protocol. Cover the w
 - **Product:** name and version, if known.
 - **Environment:** testnet or mainnet — never confuse the two.
 - **Period:** YYYY-MM-DD to YYYY-MM-DD.
-- **Tester:** who used the product, and in what role.
+- **Test context:** role and conditions under which the product was used.
 
 ## What worked well
 
@@ -51,4 +51,4 @@ Concrete improvements, each following from an observed problem. Separate quick f
 
 ## Limitations
 
-What was not tested, sample size, time window, and anything outside the tester's control.
+What was not tested, sample size, time window, and anything outside the scope of the test.
