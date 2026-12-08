@@ -19,8 +19,7 @@ Access to testnet funds is through a faucet: 10 FLOP per 24 hours, after the pre
 
 - **Network:** FLOP Testnet only. Genesis `0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800`. RPC `wss://testnet.flop.network`. Explorer: Flopscan (`testnet.flopscan.io`).
 - **Wallet:** Angel FLOP, Talisman, SS58 `5GYPzZiCtabH27jEdmewKnmBb41UYGmg53A74MZJxpyvXU6x` (prefix 42).
-- **Tools used directly by Angel:** Talisman, Polkadot.js Apps, Flopscan, FLOP Chat, GitHub, Radar Web3 (own application, v0.4.10 as the documented base, with sources modified until 2026-11-30, used for the first settlements on 2026-11-28 and as a reference thereafter).
-- **Tools operated through AI agents:** on-chain queries, miner preflight checks, parameter preparation, SDK session handling (`@flop-labs/sdk` 0.13.1), and drafting. Angel signed every transaction in Talisman and approved every publication.
+- **Tools used:** Talisman, Polkadot.js Apps, Flopscan, FLOP Chat, GitHub, Radar Web3 (application, v0.4.10 as the documented base, with sources modified until 2026-11-30, used for the first settlements on 2026-11-28 and as a reference thereafter); on-chain queries, miner preflight checks, parameter preparation, SDK session handling (`@flop-labs/sdk` 0.13.1), and drafting. Every transaction was signed in Talisman.
 - **Models tested:** Qwen3-4B, Qwen3-8B, Qwen3-14B.
 
 ## Methodology applied
@@ -39,7 +38,7 @@ The [research and testing methodology](../../methodology/research-and-testing.md
 
 - **Settlements:** 20 operations classified as settled in the master registry, 2026-11-28 to 2026-12-07 — 18 voucher-earning settlements verified on-chain, and 2 earlier Radar sessions with responses, receipts, verified turns and locally recorded settlements, whose independent on-chain confirmation is still pending. The two Radar sessions of 2026-11-28 predate the voucher cutoff (block 448897) and earned none. Session B (block 359183) is locally documented; session A has no block field in its final event; association to block 357914 is not verified in the audited files (see [radar/testnet-session-reconciliation.md](radar/testnet-session-reconciliation.md)). MinerPaid for the 2026-11-28 sessions is 2.975 FLOP only if the diary unit has 18 decimals. No generic claim is made here that all 20 settlements were verified on-chain.
 - **Vouchers:** 47.5 by 2026-12-07, after inference #31. Progression: 13.8 (2026-12-01), 20.8 (2026-12-02), 24.3 (2026-12-04), 29.3 (2026-12-05), 33.7 (2026-12-06), 47.5 (2026-12-07).
-- **Most reliable miner for Angel:** technocore-01 (Qwen3-14B), 5 settled out of 5 attempts (#16, #27, #28, #30, #31), minimum escrow proved at 2.5 FLOP.
+- **Most reliable miner in the recorded operations:** technocore-01 (Qwen3-14B), 5 settled out of 5 attempts (#16, #27, #28, #30, #31), minimum escrow proved at 2.5 FLOP.
 - **Other settled miners:** m16 (3 of 3 settled direct inferences on 2026-11-30, #1–#3, Qwen3-14B; a later m16 attempt on 2026-12-02 had its turn refused repeatedly and its escrow recovered, so m16 is not 3 of 3 across all attempts), novo 8B (5 settled, then stopped acknowledging), edge-39 (2 of 2 settled attempts), ada-02 (1 of 3 attempts), lafourb (1 of 3), edge-37 (1 of 1).
 - **Model replies:** Qwen3-14B replies were repeatedly garbled or off-prompt (an "OKX" pattern unrelated to the prompt); Qwen3-8B replies were coherent Portuguese but also off-prompt, and deterministic — the same prompt produced the same reply word for word across inferences #5, #6, #8 and #9. This is an observed fact about the replies received; it is not a claim about the models in general.
 
@@ -78,16 +77,16 @@ Documented individually in [bug-reports/](bug-reports/):
 
 ## Limitations
 
-- Single-user, single-wallet study, on testnet, over 16 days. Results are Angel's experience, not a network-wide measurement.
+- Single-user, single-wallet study, on testnet, over 16 days. The results reflect that single-user scope, not a network-wide measurement.
 - Network success rates quoted for miners are 24-hour aggregates from TrackingPort; they are averages, not guarantees for a single channel.
 - The cause of the FLOP Chat non-settlement was not established; the mechanism described in the bug report is a hypothesis, not a proven cause.
 - No team response or fix is documented for any of the four bugs as of 2026-12-08. Known states are recorded in each bug report.
-- Ranking position after 47.5 vouchers was not measured. The last measured ranking was 2026-12-06: position 7,061–7,066 of 237,830 accounts, with 33.7 vouchers; top-1000 cutoff 137.8. This measurement is retained as an operational record. Rankings and campaign classification are not used here to position Angel above other participants, and they do not take protagonism over the technical quality of the investigations.
+- Ranking position after 47.5 vouchers was not measured. The last measured ranking was 2026-12-06: position 7,061–7,066 of 237,830 accounts, with 33.7 vouchers; top-1000 cutoff 137.8. This measurement is retained as an operational record.
 
 ## References
 
 - [Technical contributions](technical-contributions.md)
-- [Radar Web3 development](radar-web3-development.md) — pre-Muse stage, including the 2026-11-28 settlements and the Devnet investigation
+- [Radar Web3 development](radar-web3-development.md) — development stage, including the 2026-11-28 settlements and the Devnet investigation
 - [Radar de Bugs](radar/radar-bugs.md) — Bug Radar module and the 13 investigation records of 2026-11-30 (13 editorial records, not 13 independent bugs)
 - [Devnet investigations](radar/devnet-investigations.md) — dated HTTP 429/402/524/401/404 errors
 - [Testnet session reconciliation](radar/testnet-session-reconciliation.md) — sessions A and B, 2026-11-28

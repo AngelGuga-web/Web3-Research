@@ -1,13 +1,13 @@
 # Technical Contributions — FLOP Network
 
-Chronological index of Angel's public contributions on GitHub, repository flop-labs/network, account AngelGuga-web. All authorship, dates, titles and links were verified against the GitHub API on 2026-12-08.
+Chronological index of public contributions on GitHub, repository flop-labs/network, account AngelGuga-web. Dates, titles and links were verified against the GitHub API on 2026-12-08.
 
-## Issues opened by Angel
+## Issues opened
 
 ### Technical investigation issues
 
 - [#3035 — Fee changes during signing and rescue window closes before signing](https://github.com/flop-labs/network/issues/3035) — 2026-12-06. Fee variation between estimate and signing, with the rescue window closing before signing. No labels at last check. No team response documented as of 2026-12-08.
-- [#3158 — FLOP Chat: wallet-paid turns answer but never settle, so no Agent vouchers mint](https://github.com/flop-labs/network/issues/3158) — 2026-12-07. Wallet-paid turns in FLOP Chat answered but did not settle in the observed turns on 2026-12-07 (channel still Open at the last check at block 1042191; state after that not verified), with no voucher minting for those turns. The issue title is quoted verbatim. Labels applied by the repository template: `area:economics`, `status:triage`, `type:bug`. One third-party comment on 2026-12-08 by woodfuturebj-boop suggested a direct ComputeChannel settlement route via an external site; Angel replied the same day clarifying that the issue documents a settlement failure in FLOP Chat, not a missing minting method, and that direct-channel inference had already been performed successfully. No fix documented as of 2026-12-08.
+- [#3158 — FLOP Chat: wallet-paid turns answer but never settle, so no Agent vouchers mint](https://github.com/flop-labs/network/issues/3158) — 2026-12-07. Wallet-paid turns in FLOP Chat answered but did not settle in the observed turns on 2026-12-07 (channel still Open at the last check at block 1042191; state after that not verified), with no voucher minting for those turns. The issue title is quoted verbatim. Labels applied by the repository template: `area:economics`, `status:triage`, `type:bug`. One third-party comment on 2026-12-08 by woodfuturebj-boop suggested a direct ComputeChannel settlement route via an external site; a reply the same day clarified that the issue documents a settlement failure in FLOP Chat, not a missing minting method, and that direct-channel inference had already been performed successfully. No fix documented as of 2026-12-08.
 
 ### Complementary operational records
 
@@ -49,8 +49,4 @@ Opened by ygd58, 2026-12-03.
 
 ## Team responses and fixes
 
-No team response to Angel's issues or comments is documented in this record as of 2026-12-08, other than the template-applied labels on #3158. No fix for any of the reported problems is documented as of 2026-12-08. If a response or fix appears later, it will be recorded here with its date and link.
-
-## Context
-
-This record describes Angel's contributions on their own merits: the investigations, measurements and evidence in each issue and comment. It makes no comparison of quality, relevance, competence or performance between Angel and other participants, and no claim that her reports are superior to anyone else's. Technical comparisons between protocols, products, interfaces, models, features, costs and operational results are a separate matter and remain part of the investigation where they are relevant.
+No team response to the issues or comments listed here is documented in this record as of 2026-12-08, other than the template-applied labels on #3158. No fix for any of the reported problems is documented as of 2026-12-08. If a response or fix appears later, it will be recorded here with its date and link.

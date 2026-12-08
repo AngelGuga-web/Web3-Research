@@ -3,7 +3,7 @@
 Decentralized AI Infrastructure — FLOP Testnet.
 
 - [Case study](case-study.md)
-- [Radar Web3 development](radar-web3-development.md) — pre-Muse development stage, 2026-11-20 to early December 2026
+- [Radar Web3 development](radar-web3-development.md) — development stage, 2026-11-20 to early December 2026
 - [Radar de Bugs](radar/radar-bugs.md) — Bug Radar module and the 13 records of 2026-11-30
 - [Devnet investigations](radar/devnet-investigations.md)
 - [Testnet session reconciliation](radar/testnet-session-reconciliation.md) — sessions A and B, 2026-11-28
@@ -16,14 +16,14 @@ Decentralized AI Infrastructure — FLOP Testnet.
 
 ## Scope
 
-This section documents one protocol: FLOP Network, on FLOP Testnet, as tested by Angel between 2026-11-22 and 2026-12-07. It is the first protocol documented in this repository. It does not define the repository's identity or structure; future protocols are added under `protocols/` on the same pattern.
+This section documents one protocol: FLOP Network, on FLOP Testnet, as tested between 2026-11-22 and 2026-12-07. It is the first protocol documented in this repository. Future protocols are added under `protocols/` on the same pattern.
 
 FLOP Network provides decentralized AI inference. Users open a payment channel with a miner, fund it with an escrow, send a turn, and the channel settles cooperatively. A settled payment mints Agent vouchers equal to the settled escrow. Only settlements from block 448897 count for vouchers; the campaign was recorded as expiring 2027-02-28.
 
 ## Period and environments
 
 - **Environments.** **Devnet:** initial Radar development and gateway investigations (2026-11-20 to 2026-11-21). **Testnet:** later development and all operational investigations, from 2026-11-22 to 2026-12-07. **Mainnet:** no activity is claimed. The earlier statement that all activity documented here was exclusively on Testnet is corrected by this differentiation.
-- **Participation began with Radar Web3**, Angel's own Python/Tkinter application (version 0.4.10), in November 2026. Two local sessions are recorded through Radar on 2026-11-28, before the voucher cutoff, and earned no vouchers; session B (block 359183) is locally documented, session A has no block field in its final event, and block 357914 is not verified in the audited files (see [radar/testnet-session-reconciliation.md](radar/testnet-session-reconciliation.md)). The trajectory is not presented as starting with Muse; Muse became the working agent for inferences from 2026-11-30, while Radar remained as a reference. The pre-Muse development stage is documented in [radar-web3-development.md](radar-web3-development.md).
+- **Participation began with Radar Web3**, a Python/Tkinter application (version 0.4.10), in November 2026. Two local sessions are recorded through Radar on 2026-11-28, before the voucher cutoff, and earned no vouchers; session B (block 359183) is locally documented, session A has no block field in its final event, and block 357914 is not verified in the audited files (see [radar/testnet-session-reconciliation.md](radar/testnet-session-reconciliation.md)). From 2026-11-30, inferences were executed through the agent workflow, while Radar remained as a reference. The 2026-11-20 to 2026-11-30 development stage is documented in [radar-web3-development.md](radar-web3-development.md).
 - **Wallet:** Angel FLOP, Talisman, SS58 `5GYPzZiCtabH27jEdmewKnmBb41UYGmg53A74MZJxpyvXU6x` (prefix 42).
 - **Identity:** `did:key:z6MktNat7CTCQtzCKG75HmqZ1iqqqyP88SGkjUFsEiyxe1Lj` (original DID, used throughout).
 
@@ -32,7 +32,7 @@ FLOP Network provides decentralized AI inference. Users open a payment channel w
 - Settled inferences documented: 20 operations classified as settled in the master registry, from 2026-11-28 to 2026-12-07 — 18 voucher-earning settlements verified on-chain, and 2 earlier Radar sessions with responses, receipts, verified turns and locally recorded settlements, whose independent on-chain confirmation is still pending. Session B (block 359183) is locally documented; session A has no block field in its final event; association to block 357914 is not verified.
 - Agent vouchers: 47.5, reached 2026-12-07 after inference #31. Voucher progression: 13.8 (2026-12-01), 20.8 (2026-12-02), 24.3 (2026-12-04), 29.3 (2026-12-05), 33.7 (2026-12-06), 47.5 (2026-12-07).
 - Failed attempts with escrow recovered: recorded in [operational-history.md](operational-history.md). Two escrows remained trapped for days (m3, 3.5 FLOP; inference #21, 0.5 FLOP) and were recovered on 2026-12-07 when fees collapsed.
-- Two issues opened by Angel on flop-labs/network: [#3035](https://github.com/flop-labs/network/issues/3035) and [#3158](https://github.com/flop-labs/network/issues/3158).
+- Two issues opened on flop-labs/network: [#3035](https://github.com/flop-labs/network/issues/3035) and [#3158](https://github.com/flop-labs/network/issues/3158).
 - Seven technical comments on existing issues, and two access requests. See [technical-contributions.md](technical-contributions.md).
 
 ## What worked

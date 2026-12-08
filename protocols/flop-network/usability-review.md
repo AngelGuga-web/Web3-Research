@@ -1,6 +1,6 @@
 # Usability Review — FLOP Network
 
-FLOP Testnet, as experienced by Angel, 2026-11-22 to 2026-12-07. This review covers the whole user journey — faucet, miner selection, channel opening, signing, inference, settlement, recovery and chat — and records what worked as well as what did not.
+FLOP Testnet, 2026-11-22 to 2026-12-07. This review covers the whole user journey — faucet, miner selection, channel opening, signing, inference, settlement, recovery and chat — and records what worked as well as what did not.
 
 ## What worked well
 
@@ -14,8 +14,8 @@ FLOP Testnet, as experienced by Angel, 2026-11-22 to 2026-12-07. This review cov
 
 ## Ease of use
 
-- The core flow — fund, open a channel, send a turn, settle — is understandable in outline, but it is not a single flow in the product. It spans the faucet, the chat or a script, Polkadot.js Apps for signing, and an explorer for verification. A user must assemble the journey herself.
-- Each inference required preparation before signing: miner research, preflight, calibration, fee estimation and parameter checks. That preparation was done with AI-agent support; without it, the flow would not have been usable by a non-developer at the same pace.
+- The core flow — fund, open a channel, send a turn, settle — is understandable in outline, but it is not a single flow in the product. It spans the faucet, the chat or a script, Polkadot.js Apps for signing, and an explorer for verification. The journey must be assembled across those tools.
+- Each inference required preparation before signing: miner research, preflight, calibration, fee estimation and parameter checks. Without that preparation, the flow would not have been usable by a non-developer at the same pace.
 - The session-key model is invisible to the user until it fails. A channel opened by the CLI without a persisted session seed could never receive a turn — a failure mode the user cannot see in the interface.
 
 ## Clarity of interfaces

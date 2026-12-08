@@ -1,8 +1,8 @@
 # Operational History — FLOP Network
 
-Verifiable chronology of Angel's participation on FLOP Testnet, 2026-11-22 to 2026-12-07. This is a chronology, not a dump of private operational logs. Only dates, tests, miners, models, costs, escrows, fees, vouchers, failures, recoveries and their evidence are listed. Session seeds, private keys and internal journals are not included.
+Verifiable chronology of participation on FLOP Testnet, 2026-11-22 to 2026-12-07. This is a chronology, not a dump of private operational logs. Only dates, tests, miners, models, costs, escrows, fees, vouchers, failures, recoveries and their evidence are listed. Session seeds, private keys and internal journals are not included.
 
-The pre-Muse development stage is documented separately in [radar-web3-development.md](radar-web3-development.md); it is summarised here only where it intersects the operational chronology, to avoid duplicating its full content.
+The 2026-11-20 to 2026-11-30 development stage is documented separately in [radar-web3-development.md](radar-web3-development.md); it is summarised here only where it intersects the operational chronology, to avoid duplicating its full content.
 
 Wallet: Angel FLOP, `5GYPzZiCtabH27jEdmewKnmBb41UYGmg53A74MZJxpyvXU6x` (test wallet, published in full for independent verification). Identity: `did:key:z6MktNat7CTCQtzCKG75HmqZ1iqqqyP88SGkjUFsEiyxe1Lj`.
 
@@ -14,7 +14,7 @@ Wallet: Angel FLOP, `5GYPzZiCtabH27jEdmewKnmBb41UYGmg53A74MZJxpyvXU6x` (test wal
 
 ## 2026-11-26 — Access request
 
-- Issue #1559 opened: Testnet gateway allowance, Radar Web3 / Qwen3-14B. It contains a "DID identity reconciliation" section: a divergent DID reference found in the project memory, against the original operational DID `did:key:z6MktNat7CTCQtzCKG75HmqZ1iqqqyP88SGkjUFsEiyxe1Lj`. Full investigation: [radar/did-reconciliation.md](radar/did-reconciliation.md). The divergent reference was first provably recorded in the comparison of 2026-11-26 and then in the issue; its exact origin remains unknown, no second identity was shown to have been created or used, and no causal relation to HTTP 402 is established. Angel's decision was to preserve the original identity, the Talisman wallet and the existing records. (Earlier in the chronology: on 2026-11-21 she required the original DID to be preserved exactly; on 2026-11-24 she omitted the DID from a faucet request because of a perceived divergence.)
+- Issue #1559 opened: Testnet gateway allowance, Radar Web3 / Qwen3-14B. It contains a "DID identity reconciliation" section: a divergent DID reference found in the project memory, against the original operational DID `did:key:z6MktNat7CTCQtzCKG75HmqZ1iqqqyP88SGkjUFsEiyxe1Lj`. Full investigation: [radar/did-reconciliation.md](radar/did-reconciliation.md). The divergent reference was first provably recorded in the comparison of 2026-11-26 and then in the issue; its exact origin remains unknown, no second identity was shown to have been created or used, and no causal relation to HTTP 402 is established. The original identity, the Talisman wallet and the existing records were preserved. (Earlier in the chronology: on 2026-11-21 the original DID was required to be preserved exactly; on 2026-11-24 the DID was omitted from a faucet request because of a perceived divergence.)
 
 ## 2026-11-28 — First settlements, via Radar Web3
 
@@ -33,7 +33,7 @@ Wallet: Angel FLOP, `5GYPzZiCtabH27jEdmewKnmBb41UYGmg53A74MZJxpyvXU6x` (test wal
 - Inference #1, m16, Qwen3-14B, escrow 3.5, settled block 476652, tx `0x7983835bc425643d717fd6beca48ace92d3fa9d43b63d9a6eec0f25d2065c76a`, miner paid 2.975, voucher 3.5.
 - Inference #2, m16, Qwen3-14B, escrow 3.5, settled block 478912, tx `0xacf1af5f60d56911cefb527b93505133fb363d4f2f832584d03d3c82d649842c`, miner paid 2.975, voucher 3.5.
 - Inference #3, m16, Qwen3-14B, escrow 3.5, settled block 481324, tx `0x94a6648210723b5cfd58da682be5c24d297fb64f22b5d1f163e929be72474f7f`, miner paid 2.975, voucher 3.5.
-- A Radar channel (escrow 0.1 FLOP, channel `0x0b5f22953d9785b7cf21e80a980041452306e2ba44c78ddc438d076e1e0f09e4`, opened block 456796) remained open without a validated turn. By decision of Angel it was left parked; it was still Open at the last check on 2026-12-07. No later state was verified for this record.
+- A Radar channel (escrow 0.1 FLOP, channel `0x0b5f22953d9785b7cf21e80a980041452306e2ba44c78ddc438d076e1e0f09e4`, opened block 456796) remained open without a validated turn. It was left parked; it was still Open at the last check on 2026-12-07. No later state was verified for this record.
 
 ## 2026-12-01 — Six settlements, faucet failures
 
@@ -60,7 +60,7 @@ Wallet: Angel FLOP, `5GYPzZiCtabH27jEdmewKnmBb41UYGmg53A74MZJxpyvXU6x` (test wal
 - Faucet page showed "Testnet claim finalized. View transaction" at ~06:29; on-chain balance checked twice, one minute apart, stayed 0.0425 FLOP, nonce 45. No credit.
 - Comment published on #2203 documenting the above.
 - FLOP Chat retested: no model ready for wallet payment; miners unavailable or busy. Nothing sent, nothing charged.
-- Recurring faucet automation was cancelled by Angel at ~15:41.
+- Recurring faucet automation was cancelled at ~15:41.
 
 ## 2026-12-04 — Refill through FLOP Chat, inference #22
 
@@ -79,7 +79,7 @@ Wallet: Angel FLOP, `5GYPzZiCtabH27jEdmewKnmBb41UYGmg53A74MZJxpyvXU6x` (test wal
 
 ## 2026-12-06 — Inference #26, issue #3035
 
-- Faucet: portal showed green without crediting; Angel obtained 10 FLOP through FLOP Chat on the third attempt. Credit confirmed on-chain, block 955357. Balance 10.6707 FLOP, nonce 51.
+- Faucet: portal showed green without crediting; 10 FLOP were obtained through FLOP Chat on the third attempt. Credit confirmed on-chain, block 955357. Balance 10.6707 FLOP, nonce 51.
 - Inference #26, edge-39, Qwen3-8B, escrow 4.4, settled block 960430, tx `0xb2518f575bf210d25578fd94d2096eef32974a4cc55a05ee013210c7536bec1a`, miner paid 3.74, burned 0, voucher 4.4. Vouchers 29.3 → 33.7. Free balance after: 0.9726 FLOP, nonce 52. Fee shown was 4.9623 FLOP in Polkadot.js and 3.543 FLOP in Talisman for the same transaction.
 - Ranking measured on-chain, block 961225: position 7,061–7,066 of 237,830 accounts, 33.7 vouchers; top-1000 cutoff 137.8.
 - Issue #3035 published.
@@ -87,10 +87,10 @@ Wallet: Angel FLOP, `5GYPzZiCtabH27jEdmewKnmBb41UYGmg53A74MZJxpyvXU6x` (test wal
 
 ## 2026-12-07 — Rescues, four settlements, FLOP Chat bug
 
-- **Rescue m3:** fee collapsed to 0.0073719357 FLOP. Signed by Angel; channel `0xe7a02734b7f3011d20ec16013b8afb3885093c5b0354636015d6cc14628749a0` closed, block 1031033, fee paid 0.0074 FLOP. Free balance 0.9726 → 4.4652 FLOP, nonce 53.
-- **Rescue #21:** fee 0.0140329057 FLOP. Signed by Angel; channel `0x9d9f05af57fb916ded2e3394b559448985c00997652f7a3e58f82bf383572a5a` closed, block 1031189, fee paid ~0.01 FLOP. Free balance 4.9512 FLOP, nonce 54.
-- The Radar channel (0.1 FLOP) was left parked by Angel's decision; Radar was deactivated.
-- Agent wallet top-up: 0.1 FLOP transferred from the agent wallet to Angel FLOP, fee 0.002724 FLOP, tx `0x92229e42639ce691c98055b5555ede84aa4e213ca8e4bad297177180dbba592b`. Returned by Angel the same day after the faucet credit.
+- **Rescue m3:** fee collapsed to 0.0073719357 FLOP. The rescue was signed; channel `0xe7a02734b7f3011d20ec16013b8afb3885093c5b0354636015d6cc14628749a0` closed, block 1031033, fee paid 0.0074 FLOP. Free balance 0.9726 → 4.4652 FLOP, nonce 53.
+- **Rescue #21:** fee 0.0140329057 FLOP. The rescue was signed; channel `0x9d9f05af57fb916ded2e3394b559448985c00997652f7a3e58f82bf383572a5a` closed, block 1031189, fee paid ~0.01 FLOP. Free balance 4.9512 FLOP, nonce 54.
+- The Radar channel (0.1 FLOP) was left parked; Radar was not being used operationally at that time.
+- Agent wallet top-up: 0.1 FLOP transferred from the agent wallet to Angel FLOP, fee 0.002724 FLOP, tx `0x92229e42639ce691c98055b5555ede84aa4e213ca8e4bad297177180dbba592b`. Returned the same day after the faucet credit.
 - Inference #27, technocore-01, Qwen3-14B, escrow 2.5, settled block 1032585, tx `0xf410c77e2276f23a53de80764fbff04a84d867facd07c2cd9063339185b87d2d`, miner paid 2.125, voucher 2.5. Vouchers 33.7 → 36.2.
 - Inference #28, technocore-01, Qwen3-14B, escrow 2.5, settled block 1033751, tx `0xf57d4b3be8948d3b382e4ad6f1c77b4163dd87a6e5639cdda41ee44ca7946b09`, miner paid 2.125, voucher 2.5. Vouchers 36.2 → 38.7.
 - Faucet: 10 FLOP credited through FLOP Chat, tx `0x5a89cb4a4d2b108b85546d7d783c50afc12f467d4cda2572a93958343bd9e683`, block 1039097. About 0.98 FLOP held as chat inference funding. Free balance 9.049 FLOP, then 8.9463 FLOP after the 0.1 FLOP return, nonce 58.
