@@ -104,3 +104,14 @@ The mechanism of the 2026-12-01 (~19:15) and 2026-12-05 (~17:10) credits was not
 ## Ranking measurement
 
 - 2026-12-06, block 961225: position 7,061–7,066 of 237,830 accounts, 33.7 vouchers; top-1000 cutoff 137.8. No ranking was measured after 47.5 vouchers.
+
+## Update — 2026-12-22
+
+Evidence through 2026-12-07 remains in its historical sections. Public evidence attached to the 2026-12-20 and 2026-12-22 GitHub comments is indexed from technical-contributions.md and case-study.md. Screenshots that were unavailable were not fabricated.
+
+## Document control
+
+- Period analysed: historical content above through its original cutoff; update verified through 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; this document's historical sections, preserved with their original periods.
