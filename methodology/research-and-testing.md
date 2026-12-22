@@ -117,3 +117,14 @@ Every investigation has limits. State them:
 
 - It does not certify a protocol as safe, audited or production-ready.
 - It does not treat a single successful run as proof that a product always works, or a single failure as proof that it never does.
+
+## Update — 2026-12-22
+
+Permanent portfolio maintenance rule: every new public GitHub contribution is added to the relevant chronological index with date, direct link, clear summary and verification state. A contribution is not documentarily complete until the index is updated.
+
+## Document control
+
+- Period analysed: historical content above through its original cutoff; update verified through 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; this document's historical sections, preserved with their original periods.
