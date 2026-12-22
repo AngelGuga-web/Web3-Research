@@ -74,3 +74,14 @@ A third-party comment on #3158 by woodfuturebj-boop suggested a direct ComputeCh
 ## Known state
 
 Open as of 2026-12-08. No fix documented. The channel's state after block 1042191 was not verified for this record.
+
+## Update — 2026-12-22
+
+GitHub records issue #3158 as closed on 2026-12-10. Closure is recorded as GitHub state only and is not presented here as proof that every reported settlement case was solved. Later delivery and settlement evidence continues in #3580.
+
+## Document control
+
+- Period analysed: historical content above through its original cutoff; update verified through 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; this document's historical sections, preserved with their original periods.

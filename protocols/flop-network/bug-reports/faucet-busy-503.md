@@ -59,3 +59,14 @@ Hypothesis, not proven: the grant queue fills in under a second after each batch
 ## Known state
 
 Open as of 2026-12-08. No fix documented. The faucet did credit grants on 2026-12-01 (~19:15), 2026-12-04, 2026-12-05, 2026-12-06 and 2026-12-07, so the endpoint is not permanently broken.
+
+## Update — 2026-12-22
+
+This historical report remains tied to its original period. Later faucet evidence is indexed chronologically in technical-contributions.md, including #3537 and #3579.
+
+## Document control
+
+- Period analysed: historical content above through its original cutoff; update verified through 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; this document's historical sections, preserved with their original periods.

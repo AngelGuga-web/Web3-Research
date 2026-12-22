@@ -61,3 +61,14 @@ Hypothesis, not proven: the fee multiplier reacts to congestion and changes fast
 ## Known state
 
 Open as of 2026-12-08. No team response or fix documented.
+
+## Update — 2026-12-22
+
+This historical report remains tied to its original period. Later opening-fee evidence, including the 2026-12-22 comment, is indexed in technical-contributions.md and discussed in #4089.
+
+## Document control
+
+- Period analysed: historical content above through its original cutoff; update verified through 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; this document's historical sections, preserved with their original periods.

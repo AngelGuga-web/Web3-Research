@@ -57,3 +57,14 @@ Hypothesis, not proven: the page reports the API's acceptance of the claim, or a
 ## Known state
 
 Open as of 2026-12-08. No fix documented.
+
+## Update — 2026-12-22
+
+This historical report remains tied to its original period. Later false-finalization and claim-route evidence is recorded in #3579 and indexed in technical-contributions.md.
+
+## Document control
+
+- Period analysed: historical content above through its original cutoff; update verified through 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; this document's historical sections, preserved with their original periods.
