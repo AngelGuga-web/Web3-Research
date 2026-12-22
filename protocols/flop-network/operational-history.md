@@ -106,3 +106,14 @@ Wallet: Angel FLOP, `5GYPzZiCtabH27jEdmewKnmBb41UYGmg53A74MZJxpyvXU6x` (test wal
 - Vouchers: 47.5 as of 2026-12-07.
 - Free balance as of 2026-12-07: 0.112 FLOP, nonce 62.
 - Open channels as of 2026-12-07: the FLOP Chat channel (0.5 FLOP, channel `0x04fc8490685884db5542a15ef854b6b93f4364b0cefaa9f938136390cf5eab5d`, opened 1039136, Open at last check block 1042191) and the parked Radar channel (0.1 FLOP, channel `0x0b5f22953d9785b7cf21e80a980041452306e2ba44c78ddc438d076e1e0f09e4`, Open at last check 2026-12-07). No later state was verified for this record.
+
+## Update — 2026-12-22
+
+The history above is preserved through its original cutoff. Later public evidence is indexed chronologically in technical-contributions.md and synthesized in case-study.md, including the 2026-12-22 comments on #4102, #3580 and #4089.
+
+## Document control
+
+- Period analysed: historical content above through its original cutoff; update verified through 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; this document's historical sections, preserved with their original periods.

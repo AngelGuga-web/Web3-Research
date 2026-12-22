@@ -77,3 +77,35 @@ FLOP Testnet, 2026-11-22 to 2026-12-07. This review covers the whole user journe
 - Make "finalized" in the faucet mean an on-chain transfer, and use a fresh nonce per attempt.
 - Give plain-language errors with a next step, not only codes.
 - Show channel state and acknowledgement progress in the product, not only in an explorer.
+
+
+## Update — 2026-12-08 to 2026-12-22
+
+The original review period above, 2026-11-22 to 2026-12-07, remains the historical baseline. The later public record adds these consumer-journey findings:
+
+- **Rule clarity is part of usability.** A voucher-accounting change without published implementation details prevents planning; clarification was requested in [#3362](https://github.com/flop-labs/network/issues/3362).
+- **A success state must match the chain.** The faucet portal again showed a finalized claim without a corresponding new credit, while other official routes failed the same day ([#3579](https://github.com/flop-labs/network/issues/3579)).
+- **Delivery is not completion.** Delivered compute without settlement, partial turn delivery and zero-turn openings leave cost, waiting and retained guarantees unresolved ([#3580](https://github.com/flop-labs/network/issues/3580), [#4102](https://github.com/flop-labs/network/issues/4102)).
+- **Locked funds need a visible end.** Prolonged Settling state affects trust and retention even when an answer was received ([#3857](https://github.com/flop-labs/network/issues/3857)).
+- **Opening cost needs a binding quote.** Public evidence on 2026-12-20 and 2026-12-22 separated recorded opening fees, quotes, retained guarantees and unproven recovery, including fees paid when no turn was delivered ([#4089](https://github.com/flop-labs/network/issues/4089)).
+- **Discovery must be dependable.** Mailbox and catalog failures make available compute hard to see before purchase ([#4083](https://github.com/flop-labs/network/issues/4083)).
+
+### Updated improvement priorities
+
+1. Binding total-cost quote before signing, with a clear cap.
+2. Capacity and readiness confirmation before contracting.
+3. Plain-language, actionable errors with a next step.
+4. Channel tracking until settlement or refund, including a visible release deadline.
+5. Consumer protection or credit when contracted compute is not delivered.
+6. Public full-completion and settlement indicators, with periods and denominators stated.
+
+
+---
+
+## Document control
+
+- Period analysed: original review 2026-11-22 to 2026-12-07; update 2026-12-08 to 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; the historical sections above, preserved with their original periods and audit dates.
+- Maintenance rule: every new public GitHub contribution is added to the chronological portfolio index with its date, direct link, description and verification state. A contribution is not documentarily complete until that index is updated.

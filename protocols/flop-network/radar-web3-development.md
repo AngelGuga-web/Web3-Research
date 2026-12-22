@@ -319,3 +319,25 @@ The following items remain unverified in the documentary record, with their stat
 ## Security
 
 No private keys, seed phrases, credentials, passwords, authentication tokens, PEM files, session keys, `.env` files, session journals, or unsanitised logs are included in this document. The test wallet address, DID, channel identifiers, transaction hashes, blocks and balances appear in full where relevant to verification. The wallet is a test wallet, not a personal financial wallet. Source code is not published here; file names are historical references only.
+
+
+## Update — 2026-12-08 to 2026-12-22
+
+The documentary audit and historical chronology above remain dated 2026-12-08 and earlier. They are not rewritten by this update.
+
+Radar Web3 evolved from the experimental application documented above into a personal development project with a coordination role in consumer-side FLOP research, working alongside Angel Agent in execution and reporting. The public record of that collaboration includes the consolidated consumer update in [#4102](https://github.com/flop-labs/network/issues/4102), delivery and settlement evidence in [#3580](https://github.com/flop-labs/network/issues/3580), and opening-fee evidence in [#4089](https://github.com/flop-labs/network/issues/4089), all updated on 2026-12-22.
+
+This public development record intentionally documents purpose, outcomes, evidence, limitations and audit dates. It does not publish internal configurations, credentials, operating strategies or optimisation methods.
+
+The historical gaps listed above remain open unless a later dated audit closes them with evidence. In particular, this update does not convert the reported 15 local tests into a located test report, and it does not upgrade the documentary status of the 2026-11-28 sessions.
+
+
+---
+
+## Document control
+
+- Period analysed: historical development record through the 2026-12-08 documentary audit; update 2026-12-08 to 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; the historical sections above, preserved with their original periods and audit dates.
+- Maintenance rule: every new public GitHub contribution is added to the chronological portfolio index with its date, direct link, description and verification state. A contribution is not documentarily complete until that index is updated.

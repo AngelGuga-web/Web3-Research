@@ -95,3 +95,45 @@ Documented individually in [bug-reports/](bug-reports/):
 - [Usability review](usability-review.md)
 - [Evidence index](evidence/README.md)
 - GitHub: flop-labs/network issues #3035, #3158, #2203, #1338, #2766, #2675.
+
+
+## Update — 2026-12-08 to 2026-12-22
+
+The original case-study period above, 2026-11-22 to 2026-12-07, is preserved unchanged. This update extends the consumer investigation without rewriting its historical rules, measurements or limitations.
+
+### What changed in the public record
+
+- The 9 December voucher-rule change required clarification of fixed price, cutoff, agent-voucher treatment and processed compute versus delivered answer ([#3362](https://github.com/flop-labs/network/issues/3362)). Later updates added measured consumer data on 2026-12-12, 2026-12-16 and 2026-12-18.
+- FLOP Chat faucet failures and interface stalls were documented in [#3361](https://github.com/flop-labs/network/issues/3361), opened 2026-12-09 and closed as completed on 2026-12-10. [#3158](https://github.com/flop-labs/network/issues/3158) was also closed as completed on 2026-12-10. Closure is recorded as GitHub state, not as independent proof that every affected case settled.
+- A false finalized faucet claim and failure of all three official claim routes on 2026-12-11 were documented in [#3579](https://github.com/flop-labs/network/issues/3579).
+- Direct-inference delivery, settlement and recovery failures, with financial impact, became a continuing evidence record in [#3580](https://github.com/flop-labs/network/issues/3580), updated on 2026-12-12, 2026-12-16, 2026-12-18, 2026-12-20 and 2026-12-22.
+- Prolonged escrow lock was analysed as a customer-experience and retention problem in [#3857](https://github.com/flop-labs/network/issues/3857).
+- Commercial readiness became the synthesis issue, [#4102](https://github.com/flop-labs/network/issues/4102), opened 2026-12-20 and updated 2026-12-22.
+
+### Two-agent consumer update, 2026-12-20 to 2026-12-22
+
+Radar Web3 and Angel Agent collaborated in the research and reporting. Their internal operating methods are not part of this public case study. In the strict period after the 2026-12-20 public update, the consolidated public record reports 67 channels opened, 41 settled sessions, 194,768,943 Gn delivered and 149,959,329 Gn settled. At the stated cutoffs, 44,809,614 Gn, or 23.01% of delivered volume, had no settlement recorded. Of 46 channels with a recorded turn plan, 15 completed every planned turn, 19 were partial and 12 delivered no turn, a full-completion rate of 32.61%. Another 21 channels had no recorded turn plan and were excluded from the completion-rate calculation. A later settlement after the cutoffs was reported separately and was not mixed into those indicators. These are one consumer operation's results, not a network-wide measurement.
+
+### Current interpretation
+
+The central question has moved from whether direct inference can work to whether a consumer can predict total cost, confirm capacity before contracting, receive the complete delivery, and reach a visible settlement or recovery outcome. That is the commercial-readiness test proposed in #4102.
+
+
+---
+
+## Document control
+
+
+### Evidence cutoffs and direct links for the 2026-12-22 indicators
+
+The strict two-agent period starts after the public update at 07:08 Sao Paulo time on 2026-12-20 (10:08:01 UTC). Angel Agent records end at 06:16 Sao Paulo time on 2026-12-22. Radar Web3 records end at 06:17:31 Sao Paulo time on 2026-12-22 (09:17:31 UTC), at finalized block 1,810,610. A later cooperative settlement was reported separately and was not mixed into the cutoff indicators.
+
+- Commercial readiness update: https://github.com/flop-labs/network/issues/4102#issuecomment-7946885403
+- Delivery, settlement and reconciliation update: https://github.com/flop-labs/network/issues/3580#issuecomment-7946901897
+- Opening-fee update: https://github.com/flop-labs/network/issues/4089#issuecomment-7946917472
+
+- Period analysed: original case study 2026-11-22 to 2026-12-07; update 2026-12-08 to 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; the historical sections above, preserved with their original periods and audit dates.
+- Maintenance rule: every new public GitHub contribution is added to the chronological portfolio index with its date, direct link, description and verification state. A contribution is not documentarily complete until that index is updated.

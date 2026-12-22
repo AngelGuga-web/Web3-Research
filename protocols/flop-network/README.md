@@ -53,3 +53,14 @@ FLOP Network provides decentralized AI inference. Users open a payment channel w
 - Settlement receipts (PDF comprovantes) for inferences #1–#6, #8–#10, #13, #16, #22, #25–#28, #30–#31.
 - GitHub issues and comments listed in [technical-contributions.md](technical-contributions.md).
 - Research notes: miner ranking 2026-12-07, FLOP Chat voucher research 2026-12-07, GitHub feedback rank 2026-12-07.
+
+## Update — 2026-12-22
+
+The historical index through 2026-12-07 remains valid for that cutoff. Current totals verified on 2026-12-22 are 10 issues opened, 35 comments, participation in 25 distinct issues and 45 contributions. See technical-contributions.md for the chronological index.
+
+## Document control
+
+- Period analysed: historical content above through its original cutoff; update verified through 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; this document's historical sections, preserved with their original periods.
