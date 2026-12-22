@@ -83,3 +83,14 @@ Web3-Research/
     ├── usability-review.md
     └── protocol-case-study.md
 ```
+
+## Update — 2026-12-22
+
+ASI Chain research is now indexed separately from FLOP Network in the [ASI Chain Technical Contributions index](protocols/asi-chain/technical-contributions.md). The FLOP portfolio was updated through 2026-12-22, including commercial readiness, delivery and settlement evidence, and opening-fee evidence. Historical periods in linked documents remain unchanged.
+
+## Document control
+
+- Period analysed: historical content above through its original cutoff; update verified through 2026-12-22
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; this document's historical sections, preserved with their original periods.
