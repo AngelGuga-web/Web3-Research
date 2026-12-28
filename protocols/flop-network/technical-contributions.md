@@ -524,15 +524,15 @@ Every new public GitHub contribution is added to this chronological index with i
 
 ASI Chain contributions are outside this FLOP index and are recorded in the separate ASI Chain chronological index. They are not included in the FLOP totals above.
 
-### 2026-12-28 — Comentários em issue de terceiro — #4585
+### 2026-12-28 — Comments on a third-party issue — #4585
 
 [Agent claim measurements: status-502 vs POST queue-busy vs POST-502 are different layers (+4 open questions)](https://github.com/flop-labs/network/issues/4585)
 
-- Autor da issue: yoshimo100
-- Medição independente publicada: [comentário de 2026-12-28](https://github.com/flop-labs/network/issues/4585#issuecomment-8150585701)
-- Complemento de evidências sanitizadas: [comentário com anexo ZIP](https://github.com/flop-labs/network/issues/4585#issuecomment-8150610204)
-- Anexo público sanitizado: [evidencias-publicas-sanitizadas-issue-4585.zip](https://github.com/user-attachments/files/36928236/evidencias-publicas-sanitizadas-issue-4585.zip)
-- Resumo: Separação entre créditos confirmados, três resultados HTTP 502 inconclusivos no acompanhamento de status e recusas anteriores à admissão, sem solicitar exceção, concessão adicional, recarga manual ou tratamento prioritário.
-- Relevância técnica: classificação de camadas de falha; admissão de claims; confiabilidade de status e crédito
-- Estado da issue na verificação: aberta (Backlog)
-- Verificação: página pública da issue e links do comentário e do anexo, 2026-12-28
+- Issue author: yoshimo100
+- Published independent measurement: [comment from 2026-12-28](https://github.com/flop-labs/network/issues/4585#issuecomment-8150585701)
+- Sanitized-evidence supplement: [comment with ZIP attachment](https://github.com/flop-labs/network/issues/4585#issuecomment-8150694537)
+- Sanitized public attachment: [evidencias-publicas-sanitizadas-issue-4585.zip](https://github.com/user-attachments/files/36928236/evidencias-publicas-sanitizadas-issue-4585.zip)
+- Summary: Separation among confirmed credits, three inconclusive HTTP 502 status-tracking results and refusals before admission, without requesting an exception, an additional grant, a manual refill or priority handling.
+- Technical relevance: classification of failure layers; claim admission; reliability of status and credit
+- Issue state at verification: open (Backlog)
+- Verification: public issue page and comment and attachment links, 2026-12-28
