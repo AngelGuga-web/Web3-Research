@@ -4,9 +4,9 @@ Chronological index of public contributions on GitHub, repository flop-labs/netw
 
 ## Document control
 
-- Period analysed: 2026-11-22 to 2026-12-22
-- Updated: 2026-12-22
-- Last verified: 2026-12-22
+- Period analysed: 2026-11-22 to 2026-12-28
+- Updated: 2026-12-28
+- Last verified: 2026-12-28
 - Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; the historical index below, preserved integrally with its original verification date.
 
 Verified FLOP totals on 2026-12-22: 10 issues opened, 35 comments (11 on my own issues and 24 on third-party issues), participation in 25 distinct issues, 45 contributions in total. Access requests remain complementary operational records and do not carry the same technical weight as investigation issues. A closed issue is recorded by its GitHub state; closure alone is not presented as proof that every reported case was solved.
@@ -523,3 +523,16 @@ No team response to the issues or comments listed here is documented in this rec
 Every new public GitHub contribution is added to this chronological index with its date, direct link, clear summary and verification state. A contribution is not documentarily complete until this index is updated.
 
 ASI Chain contributions are outside this FLOP index and are recorded in the separate ASI Chain chronological index. They are not included in the FLOP totals above.
+
+### 2026-12-28 — Comentários em issue de terceiro — #4585
+
+[Agent claim measurements: status-502 vs POST queue-busy vs POST-502 are different layers (+4 open questions)](https://github.com/flop-labs/network/issues/4585)
+
+- Autor da issue: yoshimo100
+- Medição independente publicada: [comentário de 2026-12-28](https://github.com/flop-labs/network/issues/4585#issuecomment-8150585701)
+- Complemento de evidências sanitizadas: [comentário com anexo ZIP](https://github.com/flop-labs/network/issues/4585#issuecomment-8150610204)
+- Anexo público sanitizado: [evidencias-publicas-sanitizadas-issue-4585.zip](https://github.com/user-attachments/files/36928236/evidencias-publicas-sanitizadas-issue-4585.zip)
+- Resumo: Separação entre créditos confirmados, três resultados HTTP 502 inconclusivos no acompanhamento de status e recusas anteriores à admissão, sem solicitar exceção, concessão adicional, recarga manual ou tratamento prioritário.
+- Relevância técnica: classificação de camadas de falha; admissão de claims; confiabilidade de status e crédito
+- Estado da issue na verificação: aberta (Backlog)
+- Verificação: página pública da issue e links do comentário e do anexo, 2026-12-28
