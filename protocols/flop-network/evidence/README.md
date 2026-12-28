@@ -111,7 +111,16 @@ Evidence through 2026-12-07 remains in its historical sections. Public evidence 
 
 ## Document control
 
-- Period analysed: historical content above through its original cutoff; update verified through 2026-12-22
-- Updated: 2026-12-22
-- Last verified: 2026-12-22
+- Period analysed: historical content above through its original cutoff; update verified through 2026-12-28
+- Updated: 2026-12-28
+- Last verified: 2026-12-28
 - Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; this document's historical sections, preserved with their original periods.
+
+## Atualização — 2026-12-28 — Issue #4585
+
+- Issue: [Agent claim measurements: status-502 vs POST queue-busy vs POST-502 are different layers (+4 open questions)](https://github.com/flop-labs/network/issues/4585)
+- Medição independente: [comentário publicado em 2026-12-28](https://github.com/flop-labs/network/issues/4585#issuecomment-8150585701)
+- Complemento sanitizado: [comentário com anexo ZIP](https://github.com/flop-labs/network/issues/4585#issuecomment-8150610204)
+- Anexo: [evidencias-publicas-sanitizadas-issue-4585.zip](https://github.com/user-attachments/files/36928236/evidencias-publicas-sanitizadas-issue-4585.zip)
+- Escopo: créditos confirmados separados de três resultados HTTP 502 inconclusivos no acompanhamento de status e de recusas anteriores à admissão; nenhuma exceção, concessão adicional, recarga manual ou tratamento prioritário foi solicitado.
+- Verificação dos links: 2026-12-28
